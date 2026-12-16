@@ -318,7 +318,7 @@ Please follow the [Contributor Covenant](https://www.contributor-covenant.org/) 
 
 This project is open-sourced under the **Apache License 2.0 (Apache-2.0)** — see the [LICENSE](LICENSE) file for details.
 
-Copyright © 2026 [Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd.](https://klai.top)
+Copyright © 2026 [Jinjiang Hongqizhi Information Consulting Studio](https://klai.top)
 
 ---
 
@@ -332,7 +332,7 @@ Copyright © 2026 [Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd.
 
 ## 🌐 Official Site & Related Open-Source Projects
 
-Maintained by **Jinjiang Hongqizhi Technology Enterprise Management Co., Ltd. · Feiyang R&D Center**, part of the Hongqizhi klAI open-source ecosystem.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**, part of the Hongqizhi klAI open-source ecosystem.
 
 - 🏠 **Official site**: [https://klai.top](https://klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://klai.top/opensource.html](https://klai.top/opensource.html) — all open-source projects

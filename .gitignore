@@ -44,3 +44,5 @@ test-command-palette.html
 vite.browser.config.ts
 vite.config.web.ts
 vite.web-test.config.ts
+# 旧版编译产物备份（已废弃，历史保留在 git log）
+dist-electron.bak/
